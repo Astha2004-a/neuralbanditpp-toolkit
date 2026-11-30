@@ -1,4 +1,4 @@
-# <Your name>: Neural Bandit++ extension
+# Your Name: Neural Bandit++ extension
 
 ## What I changed vs. NeuralBandit
 
