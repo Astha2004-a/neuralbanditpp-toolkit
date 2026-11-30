@@ -1,7 +1,9 @@
 # Neural Bandit++ Toolkit
 
 Shared repository for the Deep Learning for Data Science class project.
-Each student extends NeuralBandit (Allesiardo, Féraud & Bouneffouf, ICONIP 2014).
+Each student extends **NeuralBandit**, introduced in *A Neural Networks Committee for the
+Contextual Bandit Problem* (Allesiardo, Féraud & Bouneffouf, ICONIP 2014), into their own
+**Neural Bandit++**.
 
 ## How to submit
 1. Copy `students/_template/` to `students/<your UNI>/`.
