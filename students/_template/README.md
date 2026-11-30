@@ -1,4 +1,4 @@
-# <Your Name> (<UNI>): Neural Bandit++ extension
+# Your Name (UNI): Neural Bandit++ extension
 
 **Course:** Deep Learning for Data Science  
 **Base paper:** NeuralBandit (Allesiardo, Féraud & Bouneffouf, ICONIP 2014)
