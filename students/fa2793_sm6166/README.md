@@ -292,49 +292,64 @@ protocols differ.
 [1] Robin Allesiardo, Raphaël Féraud, and Djallel Bouneffouf. 2014. A Neural Net-
 works Committee for the Contextual Bandit Problem. In Neural Information
 Processing. Springer.
+
 [2] Yikun Ban, Yuchen Yan, Arindam Banerjee, and Jingrui He. 2026. Neural Ex-
 ploitation and Exploration of Contextual Bandits. Journal of Machine Learning
 Research 27, 55 (2026), 1–38.
+
 [3] Dongruo Zhou, Lihong Li, and Quanquan Gu. 2020. Neural Contextual Bandits
 with UCB-based Exploration. In Proceedings of the 37th International Conference
 on Machine Learning, Vol. 119. PMLR, 11492–11502.
+
 [4] Qingyun Wu, Naveen Iyer, and Hongning Wang. 2018. Learning Contextual
 Bandits in a Non-stationary Environment. In Proceedings of the 41st International
 ACM SIGIR Conference on Research and Development in Information Retrieval.
 495–504.
+
 [5] Haipeng Luo, Chen-Yu Wei, Alekh Agarwal, and John Langford. 2018. Efficient
 Contextual Bandits in Non-stationary Worlds. In Proceedings of the 31st Conference
 on Learning Theory, Vol. 75. PMLR, 1739–1776.
+
 [6] Yifang Chen, Chung-Wei Lee, Haipeng Luo, and Chen-Yu Wei. 2019. A New Algo-
 rithm for Non-stationary Contextual Bandits: Efficient, Optimal and Parameter-
 free. In Proceedings of the 32nd Conference on Learning Theory, Vol. 99. PMLR,
 696–726.
+
 [7] Aditya Ramesh, Paulo Rauber, Michelangelo Conserva, and Jürgen Schmidhuber.
 2023. Recurrent Neural-Linear Posterior Sampling for Nonstationary Contextual
 Bandits. Neural Computation 34(11),2022, 2232-72.
+
 [8] Amr Sharaf and Hal Daumé III. 2019. Meta-Learning Contextual Bandit Explo-
 ration. In NeurIPS 2019 Workshop on Meta-Learning.
+
 [9] Chelsea Finn, Pieter Abbeel, and Sergey Levine. 2017. Model-Agnostic Meta-
 Learning for Fast Adaptation of Deep Networks. In Proceedings of the 34th
 International Conference on Machine Learning, Vol. 70. PMLR, 1126–1135.
+
 [10] Yan Duan, John Schulman, Xi Chen, Peter L. Bartlett, Ilya Sutskever, and Pieter
 Abbeel. 2016. RL2: Fast Reinforcement Learning via Slow Reinforcement Learning.
 arXiv:1611.02779 [cs.AI].
+
 [11] João Gama, Indr˙ e Žliobait˙ e, Albert Bifet, Mykola Pechenizkiy, and Abdelhamid
 Bouchachia. 2014. A Survey on Concept Drift Adaptation. ACM Computing
 Surveys 46, 4 (2014), Article 44, 1–37.
+
 [12] Albert Bifet and Ricard Gavaldà. 2007. Learning from Time-Changing Data with
 Adaptive Windowing. In Proceedings of the 2007 SIAM International Conference
 on Data Mining. SIAM, 443–448.
+
 [13] Roberto Souto Maior de Barros and Silas Garrido T. de Carvalho Santos. 2018.
 A Large-Scale Comparison of Concept Drift Detectors. Information Sciences
 451–452 (2018), 348–370.
+
 [14] Lucas Baier, Tim Schlör, Jakob Schöffer, and Niklas Kühl. 2023. Detecting Concept
 Drift with Neural Network Model Uncertainty. In Proceedings of the 56th Hawaii
 International Conference on System Sciences.
+
 [15] Sreeja Ashok, Sangeetha Ezhumalai, and Tanvi Patwa. 2023. Remediating Data
 Drifts and Re-establishing ML Models. Procedia Computer Science 218 (2023),
 799–809.
+
 [16] Ignacio Cabrera Martin, Subhaditya Mukherjee, Almas Baimagambetov, Joaquin
 Vanschoren, and Nikolaos Polatidis. 2026. Evolving Machine Learning in Non-
 Stationary Environments: A Unified Survey of Drift, Forgetting, and Adaptation.
